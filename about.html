@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — GitFlow Interactive Mastery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0f19;
+      color: #e2e8f0;
+    }
+    code, pre, .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .glass-card {
+      background: rgba(17, 24, 39, 0.72);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(99, 102, 241, 0.22);
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-indigo-500 selection:text-white">
+
+  <!-- Navigation Bar -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-[#0b0f19]/90 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-sky-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <circle cx="6" cy="6" r="2.5"></circle>
+            <circle cx="18" cy="18" r="2.5"></circle>
+            <circle cx="18" cy="6" r="2.5"></circle>
+            <path d="M6 8.5v7A2.5 2.5 0 0 0 8.5 18H15.5M6 8.5C6 12 18 10 18 8.5"></path>
+          </svg>
+        </div>
+        <span class="font-bold text-lg tracking-tight text-white">Git<span class="text-indigo-400">Flow</span></span>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="index.html" class="text-slate-300 hover:text-white transition">Home</a>
+        <a href="about.html" class="text-indigo-400 font-semibold border-b-2 border-indigo-400 pb-1">About</a>
+        <a href="contact.html" class="text-slate-300 hover:text-white transition">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-3">
+        <a href="contact.html" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium transition shadow-md shadow-indigo-500/20">
+          Get in Touch
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-300 hover:bg-slate-800">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-800 bg-[#0b0f19] px-4 py-4 space-y-3">
+      <a href="index.html" class="block text-slate-300 hover:text-white py-1">Home</a>
+      <a href="about.html" class="block text-indigo-400 font-semibold py-1">About</a>
+      <a href="contact.html" class="block text-slate-300 hover:text-white py-1">Contact</a>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden py-20 px-4 sm:px-6 border-b border-slate-800/60">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(99,102,241,0.16),transparent_50%)]"></div>
+      <div class="max-w-5xl mx-auto text-center relative z-10">
+        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-mono bg-indigo-500/10 text-indigo-300 border border-indigo-500/30 mb-6">
+          <span>$ git log --oneline --mission</span>
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white mb-6">
+          Making Version Control <span class="gradient-text">Visual & Fearless</span>
+        </h1>
+        <p class="text-lg text-slate-400 max-w-2xl mx-auto leading-relaxed">
+          GitFlow was built for developers tired of memorizing cryptic terminal flags without seeing what actually happens under the hood. Learn Git and GitHub through visual state transitions, safe sandboxes, and real workflows.
+        </p>
+      </div>
+    </section>
+
+    <!-- Stats Row -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 -mt-8 relative z-20">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+        <div class="glass-card rounded-2xl p-6 text-center shadow-xl">
+          <div class="text-3xl font-extrabold text-sky-400 mb-1">4 Stages</div>
+          <div class="text-sm text-slate-400">Visualized from Working Tree to Remote</div>
+        </div>
+        <div class="glass-card rounded-2xl p-6 text-center shadow-xl">
+          <div class="text-3xl font-extrabold text-indigo-400 mb-1">Zero Risk</div>
+          <div class="text-sm text-slate-400">Browser-based CLI Sandbox Environment</div>
+        </div>
+        <div class="glass-card rounded-2xl p-6 text-center shadow-xl">
+          <div class="text-3xl font-extrabold text-purple-400 mb-1">100% Practical</div>
+          <div class="text-sm text-slate-400">Real-world Branching & PR Workflows</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Pillars -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 py-20">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-white mb-3">Our Learning Methodology</h2>
+        <p class="text-slate-400">Three core principles that turn beginners into confident collaborators.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="glass-card rounded-2xl p-7 hover:border-sky-400/50 transition">
+          <div class="w-11 h-11 rounded-xl bg-sky-500/15 text-sky-400 flex items-center justify-center font-mono font-bold text-lg mb-5">01</div>
+          <h3 class="text-xl font-bold text-white mb-2">Mental Models First</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Before typing commands, understand commits as snapshots, branches as movable pointers, and remotes as synchronized mirrors.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-7 hover:border-indigo-400/50 transition">
+          <div class="w-11 h-11 rounded-xl bg-indigo-500/15 text-indigo-400 flex items-center justify-center font-mono font-bold text-lg mb-5">02</div>
+          <h3 class="text-xl font-bold text-white mb-2">Muscle Memory CLI</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Practice staging, committing, branching, and pushing in a risk-free terminal simulator without worrying about breaking production code.
+          </p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-7 hover:border-purple-400/50 transition">
+          <div class="w-11 h-11 rounded-xl bg-purple-500/15 text-purple-400 flex items-center justify-center font-mono font-bold text-lg mb-5">03</div>
+          <h3 class="text-xl font-bold text-white mb-2">Team Collaboration</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Bridge local Git with cloud GitHub using Pull Requests, code reviews, and conflict resolution patterns used by engineering teams.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mastery Roadmap -->
+    <section class="max-w-4xl mx-auto px-4 sm:px-6 pb-20">
+      <div class="glass-card rounded-2xl p-8 sm:p-10">
+        <h2 class="text-2xl font-bold text-white mb-6">Developer Mastery Roadmap</h2>
+        <div class="space-y-6 border-l-2 border-indigo-500/40 pl-6 ml-2">
+          <div class="relative">
+            <span class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-sky-500 ring-4 ring-[#0b0f19]"></span>
+            <h4 class="font-bold text-white">Level 1: Local Snapshots</h4>
+            <p class="text-sm text-slate-400 mt-1">Master <code class="text-sky-300">git init</code>, <code class="text-sky-300">git status</code>, <code class="text-sky-300">git add</code>, and <code class="text-sky-300">git commit</code> to track project history cleanly.</p>
+          </div>
+          <div class="relative">
+            <span class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-[#0b0f19]"></span>
+            <h4 class="font-bold text-white">Level 2: Parallel Branches</h4>
+            <p class="text-sm text-slate-400 mt-1">Isolate features and bug fixes using <code class="text-indigo-300">git branch</code>, <code class="text-indigo-300">git switch</code>, and <code class="text-indigo-300">git merge</code>.</p>
+          </div>
+          <div class="relative">
+            <span class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-purple-500 ring-4 ring-[#0b0f19]"></span>
+            <h4 class="font-bold text-white">Level 3: GitHub Remotes & PRs</h4>
+            <p class="text-sm text-slate-400 mt-1">Connect local repositories to GitHub with <code class="text-purple-300">git push</code>, <code class="text-purple-300">git pull</code>, forks, and Pull Requests.</p>
+          </div>
+          <div class="relative">
+            <span class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-[#0b0f19]"></span>
+            <h4 class="font-bold text-white">Level 4: History Recovery & Rebase</h4>
+            <p class="text-sm text-slate-400 mt-1">Undo mistakes safely with <code class="text-emerald-300">git restore</code>, <code class="text-emerald-300">git revert</code>, <code class="text-emerald-300">git stash</code>, and interactive rebasing.</p>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-slate-800 flex flex-wrap gap-4 justify-between items-center">
+          <a href="index.html" class="px-5 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white text-sm font-medium transition">
+            ← Back to Interactive Lab
+          </a>
+          <a href="contact.html" class="px-5 py-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium transition">
+            Ask a Question →
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-8 px-4 sm:px-6 text-sm text-slate-500">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© 2026 GitFlow Learning Hub. Built for modern developers.</p>
+      <div class="flex items-center gap-6">
+        <a href="index.html" class="hover:text-slate-300 transition">Home</a>
+        <a href="about.html" class="text-indigo-400">About</a>
+        <a href="contact.html" class="hover:text-slate-300 transition">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
