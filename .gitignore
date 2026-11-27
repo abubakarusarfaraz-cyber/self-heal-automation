@@ -25,3 +25,6 @@ __pycache__/
 .vscode/
 .idea/
 Thumbs.db
+
+test_page.html
+debug_out.txt
